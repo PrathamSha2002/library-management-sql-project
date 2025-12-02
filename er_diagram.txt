@@ -1,0 +1,11 @@
+STUDENTS (1) ------ (M) TRANSACTIONS (M) ------ (1) BOOKS
+
+Tables:
+1) students(student_id, student_name, email)
+2) books(book_id, title, author, category, available_copies)
+3) transactions(transaction_id, student_id, book_id, issue_date, return_date, status)
+
+Relationships:
+- One student can borrow many books
+- One book can be issued many times
+- transactions table connects them
